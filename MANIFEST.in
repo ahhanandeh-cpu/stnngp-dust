@@ -1,0 +1,2 @@
+include src/stnngp_dust/*.c
+include README.md LICENSE CITATION.cff

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the accompanying paper."
+title: "stnngp-dust: nonstationary space-time NNGP with data-driven partitions and a dust regime"
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/GITHUB_USER/stnngp-dust"
+authors:
+  - family-names: Hanandeh
+    given-names: Ahmad A.
+    email: ahmad.hanandeh@yu.edu.jo
+    orcid: "https://orcid.org/0000-0001-9208-7083"
+    affiliation: "Department of Mathematics, Faculty of Science, Islamic University of Madinah, 42351, Madinah, Saudi Arabia"
+keywords:
+  - nearest-neighbour Gaussian process
+  - Vecchia approximation
+  - PM2.5
+  - mineral dust
+  - MERRA-2
+  - population exposure
+preferred-citation:
+  type: article
+  title: "A regime-switching space-time nearest-neighbour Gaussian process framework for mapping dust-driven PM2.5 and population exposure in Saudi Arabia"
+  authors:
+    - family-names: Hanandeh
+      given-names: Ahmad A.
+      orcid: "https://orcid.org/0000-0001-9208-7083"
+  journal: "Environmental Modelling & Software"
+  status: submitted
+  year: 2026

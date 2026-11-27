@@ -1,0 +1,12 @@
+{
+  "title": "stnngp-dust: nonstationary space-time NNGP with data-driven partitions and a dust regime",
+  "upload_type": "software",
+  "description": "Python/C software for fitting nonstationary space-time nearest-neighbour Gaussian processes with data-driven partitions and a dust regime to large PM2.5 datasets, scoring them on held-out blocks against simple baselines, evaluating against ground monitors and computing population-weighted exposure. Includes the MERRA-2 extract and scripts that reproduce the accompanying paper.",
+  "creators": [
+    {"name": "Hanandeh, Ahmad A.", "orcid": "0000-0001-9208-7083",
+     "affiliation": "Islamic University of Madinah; Yarmouk University"}
+  ],
+  "license": "MIT",
+  "keywords": ["nearest-neighbour Gaussian process", "Vecchia approximation", "PM2.5", "mineral dust", "MERRA-2", "population exposure", "Saudi Arabia"],
+  "version": "1.0.0"
+}

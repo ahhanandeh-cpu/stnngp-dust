@@ -1,0 +1,11 @@
+__pycache__/
+*.so
+*.pyd
+build/
+*.egg-info/
+
+paper/generated/*
+!paper/generated/.gitkeep
+paper/figures/*
+!paper/figures/.gitkeep
+data/*.tif
